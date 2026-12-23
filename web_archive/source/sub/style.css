@@ -1,0 +1,3 @@
+@import "print.css" print;
+body { font: 16px sans-serif; background: url("../paper.png"); max-width: 40em }
+table, td, th { border: 1px solid #999; border-collapse: collapse; padding: 4px }

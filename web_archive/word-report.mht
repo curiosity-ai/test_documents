@@ -1,0 +1,51 @@
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="----=_NextPart_01DB0000.00000000"
+
+This document is a Single File Web Page, also known as a Web Archive file.  If you are seeing this message, your browser
+or editor doesn't support Web Archive files.
+
+------=_NextPart_01DB0000.00000000
+Content-Location: file:///C:/0A1B2C3D/report.htm
+Content-Type: text/html; charset="windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office"
+xmlns:w=3D"urn:schemas-microsoft-com:office:word" xmlns=3D"http://www.w3.or=
+g/TR/REC-html40">
+<head><meta http-equiv=3DContent-Type content=3D"text/html; charset=3Dwindo=
+ws-1252"><meta name=3DGenerator content=3D"Microsoft Word 15">
+<link rel=3DFile-List href=3D"report_files/filelist.xml"><title>Site report=
+</title>
+<!--[if gte mso 9]><xml><o:DocumentProperties><o:Author>hidden</o:Author></=
+o:DocumentProperties></xml><![endif]-->
+<style><!-- p.MsoNormal {margin:0cm; font-size:11.0pt; font-family:"Calibri=
+",sans-serif;} @page WordSection1 {size:595.3pt 841.9pt;} --></style>
+</head><body lang=3DEN-GB><div class=3DWordSection1><h1>Site report</h1>
+<p class=3DMsoNormal>The caf=E9 bridge cost =80 12=96more than planned.<o:p=
+></o:p></p>
+<p class=3DMsoNormal><!--[if gte vml 1]><v:shape id=3D"p1"><v:imagedata src=
+=3D"report_files/image001.png"/></v:shape><![endif]--><![if !vml]><img
+width=3D120 height=3D60 src=3D"report_files/image001.png" alt=3D"Bridge in =
+June" v:shapes=3D"p1"><![endif]></p>
+<table class=3DMsoTableGrid border=3D1><tr><td><p class=3DMsoNormal>Pier</p=
+></td><td><p class=3DMsoNormal>State</p></td></tr>
+<tr><td><p class=3DMsoNormal>North</p></td><td><p class=3DMsoNormal>Good</p=
+></td></tr></table></div></body></html>
+------=_NextPart_01DB0000.00000000
+Content-Location: file:///C:/0A1B2C3D/report_files/image001.png
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAIAAAAiz+n/AAAAiUlEQVR42u3WsQkAIAxFwYzjTE7n
+TA7hEFbOoGAgcPDa31yTxFxbCQUC0KAFGjRoCqBBCzRo0BRAgxZo0KAFGrRAgwYt0KAFGjRo/Ydu
+fSgh0KBBC3QR6NtLavv4dcACDdoWNGjQsECDtgUNGjQs0KBtQYMGDQs0aFvQoEHDAg3aFjRo0LBA
+V94eSMIOvZlk9bQAAAAASUVORK5CYII=
+
+------=_NextPart_01DB0000.00000000
+Content-Location: file:///C:/0A1B2C3D/report_files/filelist.xml
+Content-Type: text/xml; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<xml><File HRef=3D"../report.htm"/></xml>
+------=_NextPart_01DB0000.00000000--

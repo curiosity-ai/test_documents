@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bridges of Łódź – a survey</title>
+<meta name="author" content="X-Ray test corpus">
+<meta name="description" content="A made-up page for tests of saved web pages">
+<link rel="stylesheet" href="sub/style.css">
+<style>h2 { border-bottom: 1px solid #28a }</style>
+<script>document.documentElement.dataset.ready = "yes"; function hello() { alert("script text must not appear") }</script>
+</head>
+<body onload="hello.name">
+<h1>Bridges of Łódź</h1>
+<p>Survey of <a href="sub/north.html">the northern bridges</a>, with a <a href="https://example.com/map?x=1&amp;y=2">map</a> and a <a href="#table">table</a>.</p>
+<p><img src="bridge.png" alt="A bridge on piers" width="120" height="60"></p>
+<h2 id="table">Spans</h2>
+<table><thead><tr><th>Bridge</th><th>Length</th><th>Built</th></tr></thead>
+<tbody><tr><td>Old Mill</td><td>42 m</td><td>1911</td></tr><tr><td>Station</td><td>118 m</td><td>1968</td></tr></tbody></table>
+<h2>Notes</h2>
+<ul><li>All lengths are between bearings.</li><li>Zażółć gęślą jaźń; 日本語.</li></ul>
+<survey-card></survey-card>
+<iframe src="sub/frame.html" width="300" height="80" title="Weather"></iframe>
+<button onclick="hello()">Print</button>
+<script>
+const s = document.querySelector("survey-card").attachShadow({ mode: "open" });
+s.innerHTML = "<style>p { color: teal }</style><p>Text of a component.</p>";
+</script>
+</body>
+</html>
