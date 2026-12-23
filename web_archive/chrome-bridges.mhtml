@@ -1,0 +1,114 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://bridges.example:8931/index.html
+Subject: =?utf-8?Q?Bridges=20of=20=C5=81=C3=B3d=C5=BA=20=E2=80=93=20a=20survey?=
+Date: Wed, 23 Dec 2026 09:27:26 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----"
+
+
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: text/html
+Content-ID: <frame-E1E0CBD8DE67FDEF883A5AB6CE522646@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://bridges.example:8931/index.html
+
+<!DOCTYPE html><html lang=3D"en" data-ready=3D"yes"><head><meta http-equiv=
+=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><link rel=3D"style=
+sheet" type=3D"text/css" href=3D"cid:css-b60ead77-8eec-4b4a-be2c-c4abf6a37a=
+9b@mhtml.blink" />
+
+<title>Bridges of =C5=81=C3=B3d=C5=BA =E2=80=93 a survey</title>
+<meta name=3D"author" content=3D"X-Ray test corpus">
+<meta name=3D"description" content=3D"A made-up page for tests of saved web=
+ pages">
+<link rel=3D"stylesheet" href=3D"http://bridges.example:8931/sub/style.css"=
+>
+
+
+</head>
+<body>
+<h1>Bridges of =C5=81=C3=B3d=C5=BA</h1>
+<p>Survey of <a href=3D"http://bridges.example:8931/sub/north.html">the nor=
+thern bridges</a>, with a <a href=3D"https://example.com/map?x=3D1&amp;y=3D=
+2">map</a> and a <a href=3D"http://bridges.example:8931/index.html#table">t=
+able</a>.</p>
+<p><img src=3D"http://bridges.example:8931/bridge.png" alt=3D"A bridge on p=
+iers" width=3D"120" height=3D"60"></p>
+<h2 id=3D"table">Spans</h2>
+<table><thead><tr><th>Bridge</th><th>Length</th><th>Built</th></tr></thead>
+<tbody><tr><td>Old Mill</td><td>42 m</td><td>1911</td></tr><tr><td>Station<=
+/td><td>118 m</td><td>1968</td></tr></tbody></table>
+<h2>Notes</h2>
+<ul><li>All lengths are between bearings.</li><li>Za=C5=BC=C3=B3=C5=82=C4=
+=87 g=C4=99=C5=9Bl=C4=85 ja=C5=BA=C5=84; =E6=97=A5=E6=9C=AC=E8=AA=9E.</li><=
+/ul>
+<survey-card><template shadowmode=3D"open"><p>Text of a component.</p></tem=
+plate></survey-card>
+<iframe src=3D"cid:frame-36EE8A4906BF4946ED19215D4183A8C8@mhtml.blink" widt=
+h=3D"300" height=3D"80" title=3D"Weather"></iframe>
+<button>Print</button>
+
+
+
+</body></html>
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: http://bridges.example:8931/bridge.png
+
+iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAIAAAAiz+n/AAAAiUlEQVR42u3WsQkAIAxFwYzjTE7n
+TA7hEFbOoGAgcPDa31yTxFxbCQUC0KAFGjRoCqBBCzRo0BRAgxZo0KAFGrRAgwYt0KAFGjRo/Ydu
+fSgh0KBBC3QR6NtLavv4dcACDdoWNGjQsECDtgUNGjQs0KBtQYMGDQs0aFvQoEHDAg3aFjRo0LBA
+V94eSMIOvZlk9bQAAAAASUVORK5CYII=
+
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: http://bridges.example:8931/paper.png
+
+iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAALUlEQVR42mN4/ez6rx8fMBEDVlGg
+agasolh0wE1mwCqKIoHmCgasolAJrC4GAGSBtrFc4hMpAAAAAElFTkSuQmCC
+
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://bridges.example:8931/sub/print.css
+
+@charset "utf-8";
+
+body { background: none; }
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://bridges.example:8931/sub/style.css
+
+@charset "utf-8";
+
+@import url("print.css") print;
+
+body { font: 16px sans-serif; background: url("../paper.png"); max-width: 4=
+0em; }
+
+table, td, th { border: 1px solid rgb(153, 153, 153); border-collapse: coll=
+apse; padding: 4px; }
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-b60ead77-8eec-4b4a-be2c-c4abf6a37a9b@mhtml.blink
+
+@charset "utf-8";
+
+h2 { border-bottom: 1px solid rgb(34, 136, 170); }
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq----
+Content-Type: text/html
+Content-ID: <frame-36EE8A4906BF4946ED19215D4183A8C8@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://bridges.example:8931/sub/frame.html
+
+<!DOCTYPE html><html><head><meta http-equiv=3D"Content-Type" content=3D"tex=
+t/html; charset=3DUTF-8"><title>Weather</title></head><body><p>Wind at the =
+site: <b>4 m/s</b>. <a href=3D"http://bridges.example:8931/sub/wind.html">M=
+ore</a></p></body></html>
+------MultipartBoundary--BYASvmiWESqEXSR6uLgq4pyAcLAEchbWmB5rt3QoIq------

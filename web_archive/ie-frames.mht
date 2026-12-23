@@ -1,0 +1,50 @@
+From: <Saved by Windows Internet Explorer 8>
+Subject: Weather archive
+Date: Tue, 28 Aug 2012 09:53:28 +0300
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----=_NextPart_000_0000_01CD8502.F991E790"
+X-MimeOLE: Produced By Microsoft MimeOLE V6.00.2900.6157
+
+This is a multi-part message in MIME format.
+
+------=_NextPart_000_0000_01CD8502.F991E790
+Content-Type: text/html;
+	charset="Windows-1252"
+Content-Location: http://weather.example/index.html
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><title>Weather archive</title></head><frameset cols=3D"20%,80%"=
+><frame src=3D"menu.html" name=3D"menu"><frame src=3D"pages/aug.html" name=
+=3D"main"><noframes>Your browser shows no frames.</noframes></frameset></ht=
+ml>
+------=_NextPart_000_0000_01CD8502.F991E790
+Content-Type: text/html;
+	charset="Windows-1252"
+Content-Location: http://weather.example/menu.html
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><title>Menu</title></head><body><a href=3D"pages/aug.html" targ=
+et=3D"main">August</a></body></html>
+------=_NextPart_000_0000_01CD8502.F991E790
+Content-Type: text/html;
+	charset="koi8-r"
+Content-Location: http://weather.example/pages/aug.html
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><title>=E1=D7=C7=D5=D3=D4</title><base href=3D"http://weather.e=
+xample/data/"></head><body background=3D"../bridge.png"><h1>=E1=D7=C7=D5=D3=
+=D4</h1><p>=E4=CF=D6=C4=D8 =C9 =D7=C5=D4=C5=D2. <a href=3D"aug.csv">=E4=C1=
+=CE=CE=D9=C5</a></p></body></html>
+------=_NextPart_000_0000_01CD8502.F991E790
+Content-Type: image/png
+Content-Location: http://weather.example/bridge.png
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAHgAAAA8CAIAAAAiz+n/AAAAiUlEQVR42u3WsQkAIAxFwYzjTE7n
+TA7hEFbOoGAgcPDa31yTxFxbCQUC0KAFGjRoCqBBCzRo0BRAgxZo0KAFGrRAgwYt0KAFGjRo/Ydu
+fSgh0KBBC3QR6NtLavv4dcACDdoWNGjQsECDtgUNGjQs0KBtQYMGDQs0aFvQoEHDAg3aFjRo0LBA
+V94eSMIOvZlk9bQAAAAASUVORK5CYII=
+
+------=_NextPart_000_0000_01CD8502.F991E790--

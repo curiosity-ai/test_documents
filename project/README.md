@@ -23,4 +23,4 @@ copyright (c) 2022 Evotec; the full text is in `evotec/LICENSE`. Microsoft Proje
 
 `testPROJECT2003.mpp` (MPP9) and `testPROJECT2007.mpp` (MPP12) from the test documents of
 [Apache Tika](https://github.com/apache/tika/tree/main/tika-parsers/tika-parsers-standard/tika-parsers-standard-modules/tika-parser-microsoft-module/src/test/resources/test-documents),
-branch `main`. Copyright The Apache Software Foundation, Apache License 2.0; the full text is in `tika/LICENSE`.
+commit `a840783648e08451d41a13aa65ec5ce5f059ada7`. Copyright The Apache Software Foundation, Apache License 2.0; the full text is in `tika/LICENSE`.
